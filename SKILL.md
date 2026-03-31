@@ -5,7 +5,7 @@ description: Verification agent skill — builds, tests, and adversarial probing
 author: xpxwo100
 tags: [verification, testing, quality, adversarial, post-task]
 license: MIT
-homepage: https://github.com/xpxwo100/openclaw-skills
+homepage: https://github.com/xpxwo100/openclaw-verify-skill
 ---
 
 # Verify Skill

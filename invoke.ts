@@ -7,8 +7,6 @@
  * Usage: 在 main agent 的任务完成后，spawn verification session
  */
 
-import type { SessionOptions } from 'openclaw'
-
 /**
  * 构建 verification session 的 task prompt
  * 对应 SKILL.md 中的 Invocation 格式
